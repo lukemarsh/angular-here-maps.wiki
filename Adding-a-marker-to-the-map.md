@@ -1,0 +1,21 @@
+include the map directive in your html:
+```html
+<map zoom="map.zoom" center="map.center">
+    <marker></marker>
+</map>
+```
+
+By default, marker directive will set your icon to the default here-map icon.
+If you set the type of the icon to html, you can set your own template:
+```js
+$scope.marker = {
+  coordinates: {
+    lng: -0.135559,
+    lat: 51.513872
+  },
+  icon: {
+    type: 'html',
+    template: '<div>Your icon</div>'
+  }
+};
+```
