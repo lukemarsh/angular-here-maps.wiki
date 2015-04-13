@@ -1,4 +1,4 @@
-include the map directive in your html:
+include the marker directive inside the map directive:
 ```html
 <map zoom="map.zoom" center="map.center">
     <marker coordinates="marker.coordinates" icon="marker.icon"></marker>
