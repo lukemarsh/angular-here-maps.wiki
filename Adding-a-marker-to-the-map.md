@@ -1,7 +1,7 @@
 include the map directive in your html:
 ```html
 <map zoom="map.zoom" center="map.center">
-    <marker></marker>
+    <marker coordinates="marker.coordinates" icon="marker.icon"></marker>
 </map>
 ```
 
