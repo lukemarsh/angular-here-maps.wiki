@@ -12,15 +12,51 @@ $scope.markers = {
       coordinates: {
         lng: -0.135559,
         lat: 51.513872
-      },
-      icon: {
-        type: 'html',
-        template: '<div>Your icon</div>',
-        window: {
-          template: '<div>This is the window template</div>'
-        }
       }
     },
+    {
+      coordinates: {
+        lng: -0.135559,
+        lat: 51.513872
+      }
+    }
+  ]
+};
+```
+
+By default, the markers directive will set the icon for each marker to the default here-map icon.
+If you set the type of the icon to html, you can set your own template:
+
+This can be done in two ways;
+
+1. Create the same template for every marker icon:
+```js
+$scope.markers = {
+  locations: [
+    {
+      coordinates: {
+        lng: -0.135559,
+        lat: 51.513872
+      }
+    },
+    {
+      coordinates: {
+        lng: -0.135559,
+        lat: 51.513872
+      }
+    }
+  ],
+  icon: {
+    type: 'html',
+    template: '<div>Your icon</div>'
+  }
+};
+```
+
+2. Create a different template for each marker icon:
+```js
+$scope.markers = {
+  locations: [
     {
       coordinates: {
         lng: -0.135559,
@@ -28,16 +64,15 @@ $scope.markers = {
       },
       icon: {
         type: 'html',
-        template: '<div>Your icon</div>'
+        template: '<div>Your new icon</div>'
+      }
+    },
+    {
+      coordinates: {
+        lng: -0.135559,
+        lat: 51.513872
       }
     }
-  ],
-  icon: {
-    type: 'html',
-    template: '<div ng-bind="content"></div>',
-    window: {
-      template: '<div>this is the window template</div>'
-    }
-  }
+  ]
 };
 ```
