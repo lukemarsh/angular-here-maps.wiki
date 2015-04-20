@@ -76,3 +76,14 @@ $scope.markers = {
   ]
 };
 ```
+
+## External Icon Templates
+
+To use an html file as your template, you can use templateUrl:
+
+```js
+icon: {
+  type: 'html'
+  template: 'path_to_template.html'
+}
+```
