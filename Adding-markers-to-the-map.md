@@ -47,7 +47,6 @@ $scope.markers = {
     }
   ],
   icon: {
-    type: 'html',
     template: '<div>Your icon</div>'
   }
 };
@@ -63,7 +62,6 @@ $scope.markers = {
         lat: 51.513872
       },
       icon: {
-        type: 'html',
         template: '<div>Your new icon</div>'
       }
     },
@@ -83,7 +81,6 @@ To use an html file as your template, you can use templateUrl:
 
 ```js
 icon: {
-  type: 'html'
   templateUrl: 'path_to_template.html'
 }
 ```
