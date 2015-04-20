@@ -87,3 +87,30 @@ icon: {
   template: 'path_to_template.html'
 }
 ```
+
+## Unique identifiers for markers
+
+You can supply an ID for each marker to differentiate between them.
+
+```js
+$scope.markers = {
+  locations: [
+    {
+      coordinates: {
+        lng: -0.135559,
+        lat: 51.513872
+      },
+      id: 1
+    },
+    {
+      coordinates: {
+        lng: -0.135559,
+        lat: 51.513872
+      },
+      id: 2
+    }
+  ]
+};
+```
+
+To access this ID in your icon template, you can use {{ id }} or <div ng-bind="id"></div>
