@@ -113,4 +113,22 @@ $scope.markers = {
 };
 ```
 
-To access this ID in your icon template, you can use {{ id }} or <div ng-bind="id"></div>
+To access this ID in your icon template, you can use "{{ id }}"
+
+## Events
+
+### Tap
+
+To execute custom code when a user taps the marker icon, you can use the tap event.
+
+```js
+icon: {
+  events: {
+    tap: function(data) {
+      // ADD CUSTOM CODE HERE
+    }
+  } 
+}
+```
+
+N.B. Marker templates have access to $scope and ID
