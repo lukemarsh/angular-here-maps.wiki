@@ -1,7 +1,7 @@
 include the markers directive inside the map directive:
 ```html
 <map zoom="map.zoom" center="map.center">
-    <markers locations="markers.locations" icon="markers.icon"></marker>
+    <markers locations="markers.locations"></marker>
 </map>
 ```
 
@@ -24,12 +24,17 @@ $scope.markers = {
 };
 ```
 
-By default, the markers directive will set the icon for each marker to the default here-map icon.
-If you set the type of the icon to html, you can set your own template:
+By default, the marker directive will use the Here Maps default icon.
+
+If you set a template, you can use your own html.
 
 This can be done in two ways;
 
 1. Create the same template for every marker icon:
+```html
+<markers locations="markers.locations" icon="markers.icon></marker>
+```
+
 ```js
 $scope.markers = {
   locations: [
@@ -69,6 +74,9 @@ $scope.markers = {
       coordinates: {
         lng: -0.135559,
         lat: 51.513872
+      },
+      icon: {
+        template: '<div>Another icon</div>'
       }
     }
   ]
