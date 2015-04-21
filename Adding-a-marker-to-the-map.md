@@ -15,6 +15,7 @@ $scope.marker = {
 ```
 
 By default, the marker directive will use the Here Maps default icon.
+
 If you set a template, you can use your own html.
 
 ```html
